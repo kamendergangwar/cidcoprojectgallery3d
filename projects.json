@@ -1,0 +1,378 @@
+[
+  {
+    "id": 1,
+    "name": "Kharkopar West",
+    "sector": "Sector 8A",
+    "maharera": "P52000079747",
+    "completionDate": "01-05-2027",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.18 To 27.48 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 896
+      }
+    ],
+    "images": {
+      "render": "850x530kharkopar-west-cam-01.jpg",
+      "location": "Kharkopar-West.png"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Kharkopar (E) P3 Extension",
+    "sector": "Sector 16A",
+    "maharera": "P52000079802",
+    "completionDate": "31-12-2028",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["LIG", "LIG-B"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.12 To 27.49 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 723
+      },
+      {
+        "type": "2BHK",
+        "reraCarpetArea": "50.67 To 52.38 SQMT",
+        "carpetAreaSqft": 567,
+        "totalFlats": 1425
+      }
+    ],
+    "images": {
+      "render": "850x530850x530kharkopar-east-cam-04.jpg",
+      "location": "WhatsApp-Image-2025-12-13-at-18.30.04.jpeg"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Himalaya Heights",
+    "sector": "Sector 39",
+    "maharera": "P52000030419",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 131
+      }
+    ],
+    "images": {
+      "render": "850x530850x530mansarovar.png",
+      "location": "Mansarovar-Railway-Station-P52000030419.jpeg"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sagar Mala-I",
+    "sector": "Sector 28",
+    "maharera": "P52000028246",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Renewal is in process for revised date upto 2027. Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.16 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 407
+      }
+    ],
+    "images": {
+      "render": "850x530850x530khandeshwar-railway-station-1.jpg",
+      "location": "Khandeshwar-Railway-Station-P52000028246.jpeg"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Raigad Residency",
+    "sector": "Sector 39",
+    "maharera": "P52000045446",
+    "completionDate": "31-12-2027",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.47 To 27.56 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 5949
+      }
+    ],
+    "images": {
+      "render": "850x530taloja-39.jpg",
+      "location": "Sector-39-Taloja-P52000045446.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Raigad Estate Phase-I",
+    "sector": "Sector 28",
+    "maharera": "P52000028287",
+    "completionDate": "OC Received",
+    "completionStatus": "OC Received. Ready for Possession",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "26.86 To 27.09 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 834
+      }
+    ],
+    "images": {
+      "render": "850x530taloja-28.jpg",
+      "location": "Taloja-Sector-28-P52000028287.jpg"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Vijaydurga Vista",
+    "sector": "Sector 37",
+    "maharera": "P52000028240",
+    "completionDate": "OC Received",
+    "completionStatus": "OC Received. Ready for Possession",
+    "category": ["LIG-A", "LIG-B"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "33.69 To 34.85 SQMT",
+        "carpetAreaSqft": 398,
+        "totalFlats": 463
+      },
+      {
+        "type": "2BHK",
+        "reraCarpetArea": "46.211 To 48.565 SQMT",
+        "carpetAreaSqft": 540,
+        "totalFlats": 3
+      }
+    ],
+    "images": {
+      "render": "850x530taloja-37.jpg",
+      "location": "Taloja-Sector-37-P52000028240.jpg"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Heritage Enclave",
+    "sector": "Sector 8",
+    "maharera": "P52000028195",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Renewal is in process for revised date upto 31.07.2027. Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 47
+      }
+    ],
+    "images": {
+      "render": "850x530panvel-final.jpg",
+      "location": "New-Panvel-Bus-Terminus-P52000028195.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Palm Crest",
+    "sector": "Sector 19",
+    "maharera": "P51700030100",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Renewal is in process for revised date upto 31.12.2028. Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 2120
+      }
+    ],
+    "images": {
+      "render": "850x530vashi-truck-terminal-14-11zon.jpg",
+      "location": "Vashi-Truck-Truck-Terminus.jpg"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Vikramshila Legacy",
+    "sector": "Sector 14",
+    "maharera": "P52000028204",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Renewal is in process for revised date upto 31.07.2027. Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 70
+      }
+    ],
+    "images": {
+      "render": "850x53014c2556a12.jpg",
+      "location": "Kharghar-Bus-Terminus-P52000028204.jpg"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Takshashila Heights",
+    "sector": "Sector 14",
+    "maharera": "P52000028196",
+    "completionDate": "30-04-2028",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 880
+      }
+    ],
+    "images": {
+      "render": "850x530kharghar-bus-depot.jpg",
+      "location": "Kharghar-Bus-Depot-P52000028196.jpg"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Nalanda Imperial",
+    "sector": "Sector 1A",
+    "maharera": "P52000032944",
+    "completionDate": "31-12-2027",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["LIG-B"],
+    "units": [
+      {
+        "type": "2BHK",
+        "reraCarpetArea": "47.227 SQMT",
+        "carpetAreaSqft": 540,
+        "totalFlats": 958
+      }
+    ],
+    "images": {
+      "render": "850x530a32356331c.jpg",
+      "location": "Kharghar-Railway-Station-.jpg"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Pragati Paradise",
+    "sector": "Sector 17",
+    "maharera": "P52000028183",
+    "completionDate": "31-12-2030",
+    "completionStatus": "Renewal is in process for revised date upto 31.08.2028. Possession Subject to OC",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.10 To 27.12 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 757
+      }
+    ],
+    "images": {
+      "render": "850x530850x530kalamboli-bus-depot.jpg",
+      "location": "Kalamboli-Bus-Depot-P52000028183.jpg"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Dwarka Phase-I",
+    "sector": "Sector 16",
+    "maharera": "P52000033704",
+    "completionDate": "OC Received",
+    "completionStatus": "OC Received. Ready for Possession",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.18 To 27.48 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 78
+      }
+    ],
+    "images": {
+      "render": "850x530kharkopar-east-cam-04 (1).jpg",
+      "location": "Kharkopar-2A-P52000033704.jpg"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Dwarka Phase-II",
+    "sector": "Sector 16",
+    "maharera": "P52000033705",
+    "completionDate": "OC Received",
+    "completionStatus": "OC Received. Ready for Possession",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.18 To 27.48 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 78
+      }
+    ],
+    "images": {
+      "render": "850x530kharkopar-east-cam-01-1 (1).jpg",
+      "location": "Kharkopar-2B-P52000033705.jpg"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Ananta Towers",
+    "sector": "Sector 6",
+    "maharera": "P52000028209",
+    "completionDate": "OC Received",
+    "completionStatus": "OC Received. Ready for Possession",
+    "category": ["EWS"],
+    "annualIncome": "Upto 6 Lac/Year",
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.12 To 27.49 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 219
+      }
+    ],
+    "images": {
+      "render": "850x530850x530bamandongari.jpg",
+      "location": "Bamandongri-P52000028209-1.jpg"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Dwarka Phase-III",
+    "sector": "P3",
+    "maharera": "P52000033542",
+    "completionDate": "31-12-2026",
+    "completionStatus": "Possession Subject to OC",
+    "category": ["LIG"],
+    "units": [
+      {
+        "type": "1BHK",
+        "reraCarpetArea": "27.18 To 27.48 SQMT",
+        "carpetAreaSqft": 322,
+        "totalFlats": 838
+      }
+    ],
+    "images": {
+      "render": "850x530kharkopar-e-plot-3.jpg",
+      "location": "Kharkopar-Plot-no-3P52000033542.jpg"
+    }
+  }
+]
